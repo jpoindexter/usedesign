@@ -1,6 +1,6 @@
 ---
 name: usedesign
-description: "Use when the user invokes /usedesign, or hands over any design/UI task (screen, component, layout, color, type, motion, flow, chart, wireframe, audit, polish, copy, case study) and it's unclear which design skills to load — a router over ALL installed design skills that reads the task and picks the best 2-5 to apply."
+description: "Use when the user invokes $usedesign or /usedesign, or hands over any design/UI task (screen, component, layout, color, type, motion, flow, chart, wireframe, audit, polish, copy, case study) and it's unclear which design skills to load — a router over ALL installed design skills that reads the task and picks the best 2-5 to apply."
 ---
 
 # usedesign — design skill router
@@ -12,7 +12,7 @@ One entry point over every installed design skill. Read the task, narrow ~85 des
 1. **Read the task.** Extract two signals:
    - **Surface** — native iOS? web/cross-platform? data/charts? marketing page? wireframe/sketch?
    - **Activity** — build, audit/critique, polish, wireframe, flow-design, write copy, design-system.
-2. **Consult [`catalog.md`](catalog.md)** (this skill's folder) — every design skill grouped by family with its description. `catalog.json` is the machine-readable form.
+2. **Consult the local catalog** at `${XDG_CACHE_HOME:-~/.cache}/usedesign/catalog.md` when available. Otherwise start with the [bundled catalog](catalog.md). Confirm candidates against the current host’s enabled inventory.
 3. **Match with the heuristics below** → a shortlist. Prefer **leaf** skills over dispatchers.
 4. **Cap at 5.** If the task is squarely one family, defer to that family's dispatcher instead of hand-picking (see "Defer" below).
 5. **Announce + load.** State `Skills matched (N): …`, load each (see "Loading"), then apply. End with `Skills applied: …`.
@@ -53,16 +53,10 @@ Use `/usedesign` when the task **spans families** (e.g. "audit this iOS chart sc
 ## Loading a skill (runtime-specific)
 
 > **Claude Code / Claude:** invoke each picked skill via the `Skill` tool by its `name`.
-> **Codex / other runtimes:** open `~/.codex/skills/<name>/SKILL.md` (or `~/.claude/skills/<name>/SKILL.md`) and follow it.
+> **Codex / other runtimes:** read the selected skill at the path reported by the host. A catalog entry from another host does not establish that the current host can invoke it.
 
 The routing logic above is runtime-agnostic; only the load mechanism differs.
 
 ## Keeping the catalog current
 
-`catalog.md` / `catalog.json` are a snapshot of the installed design skills at build time. If a design skill seems missing (you added one since), regenerate:
-
-```bash
-node scripts/build-catalog.mjs            # scans ~/.claude/skills
-```
-
-Or, for a one-off check, `ls ~/.claude/skills` and read the frontmatter `description` of any candidate not in the catalog.
+From the usedesign repository, run `node scripts/build-catalog.mjs` to refresh the user cache from Claude, Codex and shared user skills. If the task runs in another checkout, use the script in the router's source repository. Check the current host's inventory for enabled project or plugin skills that the user-level scan does not cover.

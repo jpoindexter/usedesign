@@ -23,14 +23,14 @@ cd usedesign
 
 `install.sh`:
 1. Symlinks `skills/usedesign` into `~/.claude/skills` **and** `~/.codex/skills` (Claude + Codex).
-2. Refreshes the catalog from your actual `~/.claude/skills` so it matches your machine.
+2. Refreshes a user-local catalog from Claude, Codex (including a custom `CODEX_HOME`), and `~/.agents/skills`. Existing unrelated skill paths are preserved.
 
-Restart your agent session, then: `/usedesign <your design task>`.
+In a fresh session, type `$usedesign` in Codex or `/usedesign` in Claude Code, then describe your task.
 
 ## How routing works
 
 1. Read the task → extract **surface** (iOS / web / data / marketing / wireframe) and **activity** (build / audit / polish / flow / copy / design-system).
-2. Consult [`skills/usedesign/catalog.md`](skills/usedesign/catalog.md) — every design skill grouped by family with its description.
+2. Consult the user-local catalog, with the [bundled catalog](skills/usedesign/catalog.md) as a fallback.
 3. Match against the routing heuristics in [the SKILL](skills/usedesign/SKILL.md), shortlist, **cap at 5**, load, apply.
 
 Full logic lives in [`skills/usedesign/SKILL.md`](skills/usedesign/SKILL.md).
@@ -42,10 +42,11 @@ Full logic lives in [`skills/usedesign/SKILL.md`](skills/usedesign/SKILL.md).
 Added new design skills since install? Regenerate:
 
 ```bash
-node scripts/build-catalog.mjs            # scans ~/.claude/skills → catalog.json + catalog.md
+node scripts/build-catalog.mjs            # refresh the user cache
+node scripts/build-catalog.mjs <skills-directory> <output-directory>
 ```
 
-The router also falls back to a live `ls ~/.claude/skills` scan for anything not yet in the catalog, so a stale catalog degrades gracefully.
+The default output is `$XDG_CACHE_HOME/usedesign` or `~/.cache/usedesign`. Both files stay outside the source checkout. The index lists each skill name once. The active host determines which copy is available. To run the isolated installer and discovery checks, use `bash tests/install.sh`.
 
 ## Layout
 

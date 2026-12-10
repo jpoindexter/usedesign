@@ -1,43 +1,29 @@
-#!/bin/bash
-#
-# usedesign — global installer
-# Symlinks the router skill into the agent skills directories (Claude Code + Codex),
-# then refreshes the design catalog from your actually-installed skills.
-# Idempotent: safe to re-run.
-
+#!/usr/bin/env bash
+# Install the router without replacing a user's existing skill.
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SKILLS_SRC="$SCRIPT_DIR/skills"
+repo=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
+source_dir="$repo/skills/usedesign"
+targets=("$HOME/.claude/skills/usedesign" "${CODEX_HOME:-$HOME/.codex}/skills/usedesign")
 
-if [ ! -d "$SKILLS_SRC" ]; then
-  echo "❌ skills/ not found at $SKILLS_SRC"
-  exit 1
-fi
-
-TARGETS=("$HOME/.claude/skills" "$HOME/.codex/skills")
-
-echo "🎛  Installing usedesign (design skill router)"
-echo "   source: $SKILLS_SRC"
-echo ""
-
-for TARGET in "${TARGETS[@]}"; do
-  mkdir -p "$TARGET"
-  echo "→ $TARGET"
-  for SKILL_PATH in "$SKILLS_SRC"/*/; do
-    NAME="$(basename "$SKILL_PATH")"
-    ln -sfn "$SKILLS_SRC/$NAME" "$TARGET/$NAME"
-    echo "   ✅ $NAME"
-  done
-  echo ""
+for target in "${targets[@]}"; do
+  if [[ -e "$target" || -L "$target" ]]; then
+    if [[ -L "$target" && "$(cd "$target" 2>/dev/null && pwd -P)" == "$source_dir" ]]; then
+      continue
+    fi
+    printf 'Existing skill at %s. No install links changed.\n' "$target" >&2
+    exit 1
+  fi
+done
+for target in "${targets[@]}"; do
+  [[ -L "$target" ]] && continue
+  mkdir -p "$(dirname "$target")"
+  ln -s "$source_dir" "$target"
 done
 
-# Refresh the catalog from the first available skills dir so it matches this machine.
-if command -v node >/dev/null 2>&1 && [ -d "$HOME/.claude/skills" ]; then
-  echo "→ refreshing design catalog from ~/.claude/skills"
-  node "$SCRIPT_DIR/scripts/build-catalog.mjs" "$HOME/.claude/skills" "$SKILLS_SRC/usedesign" \
-    || echo "   (catalog refresh skipped — using committed baseline)"
-  echo ""
+if command -v node >/dev/null 2>&1; then
+  node "$repo/scripts/build-catalog.mjs"
+else
+  printf 'Node is unavailable. The bundled catalog is still available.\n'
 fi
-
-echo "Done. Invoke it with /usedesign <your design task> in a new session."
+printf 'Installed usedesign. In Codex type $usedesign. In Claude Code type /usedesign.\n'
