@@ -23,6 +23,13 @@ node -e 'const a=require(process.argv[1]);require("node:assert/strict").deepEqua
 mkdir "$tmp/single"
 node "$tmp/checkout/scripts/build-catalog.mjs" "$CODEX_HOME/skills" "$tmp/single"
 node -e 'require("node:assert/strict").deepEqual(require(process.argv[1]).map(e=>e.name),["ios-two"])' "$tmp/single/catalog.json"
+mkdir -p "$tmp/extra"/{other-folder,decision-noise,type,atomic-design-system}
+for name in decision-noise type atomic-design-system; do
+  printf '%s\n' '---' "name: $name" 'description: fixture' '---' > "$tmp/extra/$name/SKILL.md"
+done
+printf '%s\n' '---' "name: 'design-guide'" 'description: >-' '  First line' '  second line' '---' > "$tmp/extra/other-folder/SKILL.md"
+node "$tmp/checkout/scripts/build-catalog.mjs" "$tmp/extra" "$tmp/result"
+node -e 'const a=require(process.argv[1]), assert=require("node:assert/strict"); assert.deepEqual(a.map(s=>s.name).sort(),["atomic-design-system","design-guide","type"]); assert.equal(a.find(s=>s.name==="design-guide").description,"First line second line")' "$tmp/result/catalog.json"
 mkdir "$tmp/foreign"
 unlink "$CODEX_HOME/skills/usedesign"
 ln -s "$tmp/foreign" "$CODEX_HOME/skills/usedesign"

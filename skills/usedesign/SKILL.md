@@ -5,7 +5,9 @@ description: "Use when the user invokes $usedesign or /usedesign, or hands over 
 
 # usedesign — design skill router
 
-One entry point over every installed design skill. Read the task, narrow ~85 design skills down to the best **2–5**, load them, apply them. Don't design from memory — the picked skills carry the concrete specs.
+One entry point over every installed design skill. Read the task, narrow the available skills down to the best **2–5**, load them, apply them. Don't design from memory — the picked skills carry the concrete specs.
+
+Use the current project’s tokens, components, platforms and verification commands. Treat examples as illustrations. Never import another product’s branding, paths or layout rules by default.
 
 ## How to route (do this in order)
 
@@ -24,6 +26,9 @@ One entry point over every installed design skill. Read the task, narrow ~85 des
 | Native iOS / SwiftUI / iPhone screen | `ios26-hig-patterns` + the specific `ios-*` (typography, color-and-materials, components, layout-and-grid) |
 | Web / cross-platform screen or component | `layout-and-composition`, `components-and-states`, `color-and-elevation`, `grid-and-spacing` |
 | Product definition is unresolved (customer, outcome, evidence, metrics, AI fit) | `pm` first, then the matching design skills |
+| Component inventory, consolidation or migration | `atomic-design-system`, `design-guide` |
+| Typography / fonts / reading | `type` or the matching typography specialist |
+| Rendered UI or design regression | `visual-qa`, `design-review` when its browser tooling is available |
 | Design system / tokens | `design-tokens`, `dec-design-system-depth`, `color-and-elevation`, `components-and-states` |
 | Charts / dashboard / data graphic | `data-visualization`, `tufte` (+ `ios-charts-and-data-visualization` on iOS) |
 | Motion / animation / transition | `interaction-and-motion`, `app-motion-and-animation`, `dec-motion-animation` (+ `ios-motion-and-animation`) |
@@ -33,7 +38,7 @@ One entry point over every installed design skill. Read the task, narrow ~85 des
 | Wireframe / sketch / block out a screen | the matching `wireframe-*` — or defer to `/wireframe` |
 | Audit / critique / "is this good" / heuristic eval | `usability-heuristics`, `dec-nielsen-heuristics`, `visual-qa`, `accessibility-audit`, `anti-slop-design-law`, `ethical-design-and-dark-patterns` |
 | Case study / portfolio / project narrative | defer to `case-study`; for AI agents it routes `ai-agent-case-study` plus evidence, decision, and writing skills |
-| "Make it feel better" / polish / "feels off" | `make-interfaces-feel-better`, `polish` |
+| "Make it feel better" / polish / "feels off" | `make-interfaces-feel-better`, `visual-qa` |
 | Cognitive load / UX laws / clarity | `dec-cognitive-load`, `dec-ux-laws`, `laws-of-ux-and-psychology`, `dec-krug-laws` |
 | Landing / marketing page | `hallmark`, `anti-slop-design-law` |
 | Nutrition / food / macro app | `macro-food-app-ui`, `dense-no-scroll-layout` |
@@ -46,14 +51,14 @@ Keep the boundary explicit: `pm` owns what to build, for whom, why, how success 
 
 If the whole task sits inside one family, hand off instead of hand-picking — the family dispatcher already routes within its set:
 
-- Native iOS → `/ios` · Web/cross-platform → `/design` · Design case study → `/case-study` · Design-eng principles → `/dec` · UX flow → `/userflow` · Wireframing → `/wireframe`
+- Native iOS → `/ios` · Web/cross-platform → `/design` · Design case study → `/case-study` · Design-eng principles → `/dec` · UX flow → `/userflow` · Typography → `/type` · Wireframing → `/wireframe`
 
 Use `/usedesign` when the task **spans families** (e.g. "audit this iOS chart screen for accessibility" → `ios-charts-and-data-visualization` + `ios-accessibility` + `data-visualization`).
 
 ## Loading a skill (runtime-specific)
 
 > **Claude Code / Claude:** invoke each picked skill via the `Skill` tool by its `name`.
-> **Codex / other runtimes:** read the selected skill at the path reported by the host. A catalog entry from another host does not establish that the current host can invoke it.
+> **Codex / other runtimes:** read the selected skill at the path reported by the host. Prefer enabled, direct skills over bundled duplicates. If only a namespaced skill is available, use its full reported name (for example `design-case-study-skills:case-study`). Skip unavailable skills and select the closest enabled alternative. A catalog entry from another host does not establish that the current host can invoke it.
 
 The routing logic above is runtime-agnostic; only the load mechanism differs.
 

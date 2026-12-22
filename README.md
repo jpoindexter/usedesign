@@ -2,7 +2,7 @@
 
 `/usedesign` — one command that routes across **all** your installed design skills and picks the best 2–5 for the task at hand.
 
-You have ~85 design skills spread across five families (cross-cutting, `dec-*`, `ios-*`, `flow-*`, `wireframe-*`). Loading the right ones by hand is the bottleneck. `usedesign` reads your task, narrows the field, and loads only what's load-bearing.
+The router uses your installed design skills to select two to five specialists for each task. It covers typography, component systems, native screens, UX flows and visual review.
 
 ## What it does
 
@@ -37,7 +37,7 @@ Full logic lives in [`skills/usedesign/SKILL.md`](skills/usedesign/SKILL.md).
 
 ## The catalog
 
-`catalog.md` / `catalog.json` are generated from your installed skills by `scripts/build-catalog.mjs`. A skill counts as **design** if its folder starts with a design-family prefix (`ios` / `dec` / `flow-` / `wireframe`) or is in the curated cross-cutting set. Reasoning/critique families (`blind-*`, `si-*`, `nd-*`, `vd-*`) are intentionally excluded.
+`catalog.md` / `catalog.json` are generated from your installed skills by `scripts/build-catalog.mjs`. The generator reads declared skill names and multiline descriptions. It includes recognized families and an explicit set of standalone design commands. Confirm availability against the active host. Reasoning/critique families (`blind-*`, `si-*`, `nd-*`, `vd-*`) are intentionally excluded.
 
 Added new design skills since install? Regenerate:
 
@@ -63,3 +63,9 @@ usedesign/
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Checking discovery
+
+Run `bash tests/install.sh` to exercise a clean install, reinstall, conflict handling and catalog generation in a temporary home. The catalog uses declared skill names, handles multiline descriptions and skips broken links. A directory named `decision-*` no longer qualifies as a Design Engineering Canon skill.
+
+Try `$usedesign Audit a shared form for inconsistent controls and type.` For an existing product, start with the local design contract and check for `atomic-design-system`, `design-guide`, `type` and `visual-qa`. Prefer the enabled direct skill, then its namespaced equivalent. Catalog entries describe possible routes and do not install dependencies.

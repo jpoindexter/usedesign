@@ -1,5 +1,80 @@
 [
   {
+    "name": "brand",
+    "family": "Brand identity",
+    "description": "Use when the user invokes /brand, or asks to build, name, position, design, roll out, evaluate, or refresh a brand identity — a logo/brandmark, brand strategy, positioning, brand brief, visual system, brand guidelines, touchpoints, or a rebrand — and it is unclear which brand-identity reference skills apply. Dispatcher that routes to the right companion skills distilled from Wheeler & Meyerson's Designing Brand Identity (6e)."
+  },
+  {
+    "name": "brand-building",
+    "family": "Brand identity",
+    "description": "Brand strategy, identity, positioning, and voice development. Use when developing brand guidelines, creating positioning statements, defining brand voice, or building brand architecture."
+  },
+  {
+    "name": "brand-case-studies",
+    "family": "Brand identity",
+    "description": "Use when you need a real-world brand-identity precedent to justify a recommendation, cite a comparable project, or diagnose what made an identity succeed — e.g. a rebrand honoring heritage/equity, localizing or naming for a new market, differentiating from a parent company, launching a new company or category, unifying a fractured multi-touchpoint ecosystem, or building a dynamic/flexible system."
+  },
+  {
+    "name": "brand-dynamics",
+    "family": "Brand identity",
+    "description": "Use when accounting for contemporary forces on a brand — social justice stances, sustainability/triple bottom line, going global or localizing, AI in the workflow, big-data analytics, social media strategy, digital/AR/VR interfaces, mobile app icons, evidence-based marketing, private-label architecture, brand licensing, certification symbols, crisis communications, or personal branding."
+  },
+  {
+    "name": "brand-elements",
+    "family": "Brand identity",
+    "description": "Use when choosing or evaluating the concrete building blocks of a visual identity — deciding which type of logo or mark fits a brand (wordmark, letterform, pictorial, abstract, emblem, dynamic), naming a company or product, judging whether a name or tagline is strong, or picking whether a brand needs a character. Reach for it whenever the question is 'what type of mark/name/tagline should this be' rather than how to run the identity process."
+  },
+  {
+    "name": "brand-fundamentals",
+    "family": "Brand identity",
+    "description": "Use when someone conflates brand, branding, brand identity, and brand strategy or asks what those words mean; when justifying investment in identity; when mapping stakeholders, aligning culture with brand, defining brand experience, or choosing a brand-architecture type (branded house vs house of brands vs endorsed/hybrid); or when scoping visual identity, messaging/voice, or governance."
+  },
+  {
+    "name": "brand-guidelines",
+    "family": "Brand identity",
+    "description": "Apply Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards. A reference for shaping your own."
+  },
+  {
+    "name": "brand-ideals",
+    "family": "Brand identity",
+    "description": "Use when judging, critiquing, or defending brand identity work and functional checkboxes (recognizable, protectable, consistent) aren't enough to explain why one identity is better; evaluating a proposed logo/system, setting acceptance criteria for an identity project, repositioning a brand, or grading a merger/retail/venture identity against a rubric."
+  },
+  {
+    "name": "brand-identity-and-design-principles",
+    "family": "Brand identity",
+    "description": "Author opinionated design principles and a flexible brand identity system — name, logo, attributes-to-visuals translation, brand-in-product, the brand→token bridge, guidelines, and rebrands — that stay consistent, accessible, and alive across any surface."
+  },
+  {
+    "name": "brand-redesign",
+    "family": "Brand identity",
+    "description": "Use when deciding whether to refresh an existing brand, evolve vs overhaul a brandmark, redesign packaging, or rename a company or product — and when judging how much brand equity to preserve, whether a redesign is warranted, or how to justify the business case for change."
+  },
+  {
+    "name": "case-study",
+    "family": "Case studies",
+    "description": "Route and produce evidence-backed product or design case studies from raw notes, research, screenshots, specifications, decision logs, architecture, metrics, and project artifacts. Use when the user invokes /case-study, asks to write, critique, structure, or polish a portfolio case study, needs to explain a complex design project, or needs an AI-agent case study covering autonomy, human oversight, telemetry, trust, latency, failures, and recovery."
+  },
+  {
+    "name": "case-study-design-decisions",
+    "family": "Case studies",
+    "description": "Explain and defend pivotal design decisions in a case study using stakeholder context, user and business evidence, alternatives, constraints, trade-offs, consequences, limitations, and follow-up. Use when a portfolio draft shows screens without rationale, lists activities instead of decisions, needs executive credibility, must explain rejected options, or must communicate complex enterprise, platform, system, or AI-agent design choices."
+  },
+  {
+    "name": "case-study-story-map",
+    "family": "Case studies",
+    "description": "Map project evidence into a user-centered outcome arc for a product or design case study. Use when raw notes are chronological, the story lacks tension or a clear result, the product or designer has become the hero instead of the user, a journey needs a beginning-middle-end structure, or research and analytics must be connected to goals, conflicts, pivotal decisions, and measurable outcomes."
+  },
+  {
+    "name": "case-study-storytelling",
+    "family": "Case studies",
+    "description": "Build a coherent narrative system for complex design case studies using characters, context, plot, subplots, turning points, branching journeys, theme, scenes, and a trust or emotional arc. Use for multichannel products, nonlinear flows, service ecosystems, AI-agent experiences, portfolio presentations, or drafts that contain good evidence but read like disconnected screens and activities."
+  },
+  {
+    "name": "case-study-writing",
+    "family": "Case studies",
+    "description": "Draft, edit, and finish concise design case-study copy from an evidence ledger or structured outline. Use when a portfolio case study is verbose, vague, generic, overly chronological, full of UX process theater, missing scannable headings and captions, inconsistent in voice, or needs publication-ready structure without inventing research, metrics, outcomes, or quotes."
+  },
+  {
     "name": "accessibility-and-inclusive-design",
     "family": "Cross-cutting",
     "description": "Reference-grade guide to shipping WCAG 2.2 AA accessible, inclusively designed interfaces across web, native iOS/Android, and desktop — semantic-first markup, contrast/APCA, keyboard, screen readers, forms, touch/motor, motion/cognition, testing, and the legal floor (EAA/Section 508)."
@@ -10,9 +85,19 @@
     "description": "Audit web app for WCAG 2.1 accessibility issues and provide fixes."
   },
   {
+    "name": "agent-interface-design",
+    "family": "Cross-cutting",
+    "description": "Design or review tools, MCP servers, functions, and scripts intended for use by AI agents. Use when a tool needs long usage examples, agents call it incorrectly, parameters are ambiguous, results are unstructured, status transitions are implicit, or tool instructions duplicate the system prompt. Replace tutorial prose with precise schemas, bounded enums, clear authority, structured failures, and testable examples at the interface boundary."
+  },
+  {
     "name": "ai-agent-case-study",
     "family": "Cross-cutting",
     "description": "Structure and write design case studies for AI agents, copilots, autonomous workflows, multi-agent systems, and other probabilistic products. Use when a case study must explain autonomy levels, permissions, approval thresholds, steering, observability, user-visible rationale, uncertainty, trust calibration, streaming, latency, orchestration, failures, retries, rollback, state recovery, evals, or human-in-the-loop design."
+  },
+  {
+    "name": "always-design-system",
+    "family": "Cross-cutting",
+    "description": "MANDATORY rules - use design system tokens, existing components, and INDX Swiss patterns"
   },
   {
     "name": "anti-slop-design-law",
@@ -25,29 +110,44 @@
     "description": "Platform-agnostic motion principles for any app — the six purposes of motion and when NOT to animate, the perception thresholds (~100ms instant, 230ms perceive, 80ms floor / 500ms ceiling), duration scales and named easing curves (standard/decelerate-entrance/accelerate-exit), spring physics and the modern duration+bounce model, choreography (stagger, shared-element, asymmetric enter/exit, anticipation/follow-through), 60/120fps performance rules, and reduced-motion/vestibular accessibility, with a compact duration-by-interaction reference. Use when deciding whether an interaction deserves motion, picking a duration/curve, choreographing a transition, or auditing animation for jank or accessibility."
   },
   {
-    "name": "case-study",
+    "name": "apple-design",
     "family": "Cross-cutting",
-    "description": "Route and produce evidence-backed product or design case studies from raw notes, research, screenshots, specifications, decision logs, metrics, and project artifacts. Use when the user invokes /case-study, asks to write or structure a portfolio case study, needs to explain a complex design project, wants a project narrative or presentation, or needs an AI-agent case study that covers autonomy, human oversight, telemetry, trust, failures, and recovery."
+    "description": "Reviews and improves iOS, macOS, and cross-platform UI/UX designs using Apple's Human Interface Guidelines. Evaluates accessibility, typography, color, layout, navigation, components, dark mode, Liquid Glass, and visual consistency. Supports screenshots, Figma designs, wireframes, and source code. Provides actionable design recommendations. It also builds new HTML and CSS screens in Apple's style and writes Brazilian Portuguese UI copy. Use it for review, audit, improvement, or creation of iOS, macOS, Liquid Glass, or HIG-style interfaces, including requests in Portuguese such as 'estilo Apple', 'estilo iOS', or 'revisar esta tela'."
   },
   {
-    "name": "case-study-design-decisions",
+    "name": "apple-hig",
     "family": "Cross-cutting",
-    "description": "Explain and defend pivotal design decisions in a case study using stakeholder context, user and business evidence, alternatives, constraints, trade-offs, consequences, limitations, and follow-up. Use when a portfolio draft shows screens without rationale, lists activities instead of decisions, needs executive credibility, must explain rejected options, or must communicate complex enterprise, platform, system, or AI-agent design choices."
+    "description": "Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS."
   },
   {
-    "name": "case-study-story-map",
+    "name": "atomic-design",
     "family": "Cross-cutting",
-    "description": "Map project evidence into a user-centered outcome arc for a product or design case study. Use when raw notes are chronological, the story lacks tension or a clear result, the product or designer has become the hero instead of the user, a journey needs a beginning-middle-end structure, or research and analytics must be connected to goals, conflicts, pivotal decisions, and measurable outcomes."
+    "description": "Brad Frost's atomic design methodology (atoms → molecules → organisms → templates → pages) for architecting scalable, multi-platform design systems — use when structuring a component library, mapping tokens to components, organizing Figma/code component trees, or deciding the right level of abstraction for a UI element."
   },
   {
-    "name": "case-study-storytelling",
+    "name": "atomic-design-system",
     "family": "Cross-cutting",
-    "description": "Build a coherent narrative system for complex design case studies using characters, context, plot, subplots, turning points, branching journeys, theme, scenes, and a trust or emotional arc. Use for multichannel products, nonlinear flows, service ecosystems, AI-agent experiences, portfolio presentations, or drafts that contain good evidence but read like disconnected screens and activities."
+    "description": "Audit, create or consolidate a design system in any project using Brad Frost’s Atomic Design model. Use for UI consistency, component inventories, design tokens, hardcoded style cleanup, shared control migrations and visual QA."
   },
   {
-    "name": "case-study-writing",
+    "name": "awww",
     "family": "Cross-cutting",
-    "description": "Draft, edit, and finish concise design case-study copy from an evidence ledger or structured outline. Use when a portfolio case study is verbose, vague, generic, overly chronological, full of UX process theater, missing scannable headings and captions, inconsistent in voice, or needs publication-ready structure without inventing research, metrics, outcomes, or quotes."
+    "description": "Use when the user invokes /awww, or asks to render / score / persist / time a todo list, checklist, or task panel — dispatcher for the awwwards-todo-skills pack that routes to the right sub-skill (swiss-grid-todo-display, awwwards-interface-evaluation, cross-chat-todo-persistence, contextual-todo-triggers)."
+  },
+  {
+    "name": "awwwards-interface-evaluation",
+    "family": "Cross-cutting",
+    "description": "Use when scoring, grading, or critiquing a text/terminal/ASCII interface, a checklist render, or a todo display against a professional design rubric — applies Awwwards-style weighted criteria (Design 40%, Usability 30%, Creativity 20%, Content 10%) and returns a numeric score plus achievement level."
+  },
+  {
+    "name": "canvas-design",
+    "family": "Cross-cutting",
+    "description": "Create beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, illustrations, and static pieces."
+  },
+  {
+    "name": "clarifying-strategy",
+    "family": "Cross-cutting",
+    "description": "Use when defining what a brand stands for and what to call it — distilling research into a unifying idea, narrowing focus, writing a positioning strategy, developing a brand brief, running a naming project, or screening names for trademark/legal availability. Also when a merger, joint venture, blank-page startup, or repositioning needs a strategy or name."
   },
   {
     "name": "color-and-elevation",
@@ -58,6 +158,16 @@
     "name": "components-and-states",
     "family": "Cross-cutting",
     "description": "Reference-grade guide to designing and building UI components — anatomy, the full interaction-state matrix, variants vs sizes vs states, sizing tokens, per-component anatomy/states/a11y, and modern headless/data-state/CSS patterns across web, iOS, Android, and desktop."
+  },
+  {
+    "name": "conducting-research",
+    "family": "Cross-cutting",
+    "description": "Use when starting a brand identity project and you need to understand the organization before designing — gathering baseline documents, interviewing stakeholders, defining the problem, running market research or usability tests, auditing marketing/competitors/language, or presenting a findings report to decision makers."
+  },
+  {
+    "name": "creating-touchpoints",
+    "family": "Cross-cutting",
+    "description": "Use when the identity concept is approved and it's time to roll it out across every touchpoint — designing or reviewing the website, collateral, stationery, product, packaging, advertising, branded environments, signage/wayfinding, vehicles, uniforms, or ephemera — or when applications feel inconsistent, off-brand, or produced ad hoc without a unified system."
   },
   {
     "name": "data-visualization",
@@ -72,7 +182,72 @@
   {
     "name": "design",
     "family": "Cross-cutting",
-    "description": "Use when the user invokes /design, or asks to design/build/audit/polish a web or cross-platform UI or create a design case study — screen, component, layout, table, chart, form, color system, portfolio narrative — and it's unclear which design reference skills apply. Dispatcher that routes to the right companion skills, delegates product decisions to /pm, case studies to /case-study, and native iOS work to /ios."
+    "description": "Use when the user invokes /design, or asks to design/build/audit/polish a web or cross-platform UI or create a design case study — screen, component, layout, table, chart, form, color system, portfolio narrative — and it's unclear which design reference skills apply. Dispatcher that routes to the right companion skills, delegates case studies to /case-study, and routes native iOS work to /ios."
+  },
+  {
+    "name": "design-brief",
+    "family": "Cross-cutting",
+    "description": "Parse a structured design brief written in I-Lang protocol format into a concrete design spec. Eliminates ambiguity from vague requests like \"make it professional\" by requiring explicit dimensions: palette, typography, layout, mood, density, and constraints. Trigger keywords: \"design brief\", \"create a design brief\", \"ilang brief\", \"structured brief\"."
+  },
+  {
+    "name": "design-consultation",
+    "family": "Cross-cutting",
+    "description": "Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates font+color preview pages. Creates DESIGN.md as your project's design source of truth. For existing sites, use /plan-design-review to infer the system instead. Use when asked to \"design system\", \"brand guidelines\", or \"create DESIGN.md\". Proactively suggest when starting a new project's UI with no existing design system or DESIGN.md. (gstack)"
+  },
+  {
+    "name": "design-guide",
+    "family": "Cross-cutting",
+    "description": "Derive practical UI guidance from the current project's actual screens, tokens and shared controls. Use for new components, styling decisions, interaction states, visual consistency and maintaining a component guide across web, desktop and native apps."
+  },
+  {
+    "name": "design-html",
+    "family": "Cross-cutting",
+    "description": "Design finalization: generates production-quality Pretext-native HTML/CSS. Works with approved mockups from /design-shotgun, CEO plans from /plan-ceo-review, design review context from /plan-design-review, or from scratch with a user description. Text actually reflows, heights are computed, layouts are dynamic. 30KB overhead, zero deps. Smart API routing: picks the right Pretext patterns for each design type. Use when: \"finalize this design\", \"turn this into HTML\", \"build me a page\", \"implement this design\", or after any planning skill. Proactively suggest when user has approved a design or has a plan ready. (gstack) Voice triggers (speech-to-text aliases): \"build the design\", \"code the mockup\", \"make it real\"."
+  },
+  {
+    "name": "design-md",
+    "family": "Cross-cutting",
+    "description": "Create and manage DESIGN.md files. Useful for capturing design direction, tokens, and visual rules in a single source of truth."
+  },
+  {
+    "name": "design-review",
+    "family": "Cross-cutting",
+    "description": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them. Iteratively fixes issues in source code, committing each fix atomically and re-verifying with before/after screenshots. For plan-mode design review (before implementation), use /plan-design-review. Use when asked to \"audit the design\", \"visual QA\", \"check if it looks good\", or \"design polish\". Proactively suggest when the user mentions visual inconsistencies or wants to polish the look of a live site. (gstack)"
+  },
+  {
+    "name": "design-shotgun",
+    "family": "Cross-cutting",
+    "description": "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. Standalone design exploration you can run anytime. Use when: \"explore designs\", \"show me options\", \"design variants\", \"visual brainstorm\", or \"I don't like how this looks\". Proactively suggest when the user describes a UI feature but hasn't seen what it could look like. (gstack)"
+  },
+  {
+    "name": "design-system",
+    "family": "Cross-cutting",
+    "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations."
+  },
+  {
+    "name": "design-system-audit",
+    "family": "Cross-cutting",
+    "description": "Audit code for design system violations - grid spacing, tokens, existing components"
+  },
+  {
+    "name": "design-system-extraction",
+    "family": "Cross-cutting",
+    "description": "Extract a production-ready design system from a screenshot, UI image, or live-site capture — color, typography, spacing, radius, elevation, and components — via a structured multi-pass vision pipeline that quantizes noisy pixels into clean DTCG tokens, with observed-vs-inferred confidence labels. Use when reverse-engineering a reference UI into reusable tokens."
+  },
+  {
+    "name": "design-system-frameworks",
+    "family": "Cross-cutting",
+    "description": "Reference-grade survey of the named design systems (Material 3, Apple HIG, Fluent 2, Carbon, SLDS, Polaris, Atlassian, Primer, Ant, Spectrum) and the modern build stack (Tailwind, shadcn/ui, Radix/React Aria/Ark, MUI/Chakra/Mantine/Base) — each system's actual philosophy and rules, plus how to choose adopt-vs-adapt-vs-build."
+  },
+  {
+    "name": "design-system-governance",
+    "family": "Cross-cutting",
+    "description": "Reference-grade operating manual for running a design system as a versioned product — operating models, contribution and release process, Figma↔code token parity, documentation, adoption metrics, and the anti-patterns that kill systems."
+  },
+  {
+    "name": "design-system-patterns",
+    "family": "Cross-cutting",
+    "description": "Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design tokens, implementing theme switching, building component libraries, or establishing design system foundations."
   },
   {
     "name": "design-tokens",
@@ -80,9 +255,34 @@
     "description": "Architect, name, format, and export design tokens as the single source of truth across Figma, code, and multi-platform builds using the W3C DTCG format, a primitive→semantic→component tier model, and a Style Dictionary v4 pipeline."
   },
   {
+    "name": "designbiz",
+    "family": "Cross-cutting",
+    "description": "Use when the user invokes /designbiz, asks a design-business question (positioning, niching, what to charge, proposals, retainers, client red flags, scope creep, hiring vs staying solo, productizing or subscription offers, selling the studio), or describes a studio stuck-pattern (treated as an order-taker, underpricing, feast-famine pipeline, feedback hell, one client dominating revenue). Dispatcher that routes to the right frameworks from the design-biz-skills library (134 frameworks from 6 books) and applies 2-4 of them to the user's situation."
+  },
+  {
+    "name": "designing-identity",
+    "family": "Cross-cutting",
+    "description": "Use when starting Phase 3 creative design after the brand brief is agreed — designing the actual visual/sensory system: choosing wordmark vs symbol, building color palettes, selecting or commissioning typefaces, designing iconography, defining look and feel, adding sound/scent/touch/taste, testing marks in trial applications, or planning the first design presentation."
+  },
+  {
+    "name": "enforce-scannable-density",
+    "family": "Cross-cutting",
+    "description": "Edit a portfolio case study for high signal, compact hierarchy, and fast scanning without losing evidence. Use when a draft is fluffy, repetitive, slow to navigate, paragraph-heavy, full of generic process language, or needs concise headings, key-value blocks, comparison matrices, captions, and technical spec blocks."
+  },
+  {
     "name": "ethical-design-and-dark-patterns",
     "family": "Cross-cutting",
     "description": "Reference-grade guide to ethical interface design and the recognized deceptive-pattern taxonomy (Brignull / deceptive.design × Mathur et al.) — every dark pattern with a concrete example and ethical fix, consent and privacy UX, attention ethics, honest-default frameworks, and the FTC/GDPR/DSA legal exposure that turns each pattern into liability."
+  },
+  {
+    "name": "forms-and-data-entry",
+    "family": "Cross-cutting",
+    "description": "Reference-grade guide to forms and data entry — single-column layout, persistent labels, the right input type + mobile keyboard + autocomplete token per field, blur-timed inline validation with :user-invalid and actionable errors, smart defaults, multi-step wizards, and data tables/grids at scale, all keyboard- and screen-reader-accessible across web and mobile."
+  },
+  {
+    "name": "frontend-design",
+    "family": "Cross-cutting",
+    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
   },
   {
     "name": "grid-and-spacing",
@@ -95,9 +295,19 @@
     "description": "Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from URLs or screenshots. Use when the user asks to build a new app or landing page, wants to redesign something, invokes Hallmark by name, or uses audit/redesign/study."
   },
   {
+    "name": "huashu-design",
+    "family": "Cross-cutting",
+    "description": "花叔Design（Huashu-Design）——用HTML做高保真原型、交互Demo、幻灯片、动画、设计变体探索+设计方向顾问+专家评审的一体化设计能力。HTML是工具不是媒介，根据任务embody不同专家（UX设计师/动画师/幻灯片设计师/原型师），避免web design tropes。触发词：做原型、设计Demo、交互原型、HTML演示、动画Demo、设计变体、hi-fi设计、UI mockup、prototype、设计探索、做个HTML页面、做个可视化、app原型、iOS原型、移动应用mockup、导出MP4、导出GIF、60fps视频、设计风格、设计方向、设计哲学、配色方案、视觉风格、推荐风格、选个风格、做个好看的、评审、好不好看、review this design。**主干能力**：Junior Designer工作流（先给假设+reasoning+placeholder再迭代）、反AI slop清单、React+Babel最佳实践、Tweaks变体切换、Speaker Notes演示、Starter Components（幻灯片外壳/变体画布/动画引擎/设备边框）、App原型专属守则（默认从Wikimedia/Met/Unsplash取真图、每台iPhone包AppPhone状态管理器可交互、交付前跑Playwright点击测试）、Playwright验证、HTML动画→MP4/GIF视频导出（25fps基础 + 60fps插帧 + palette优化GIF + 6首场景化BGM + 自动fade）。**需求模糊时的Fallback**：设计方向顾问模式——从5流派×20种设计哲学（Pentagram信息建筑/Field.io运动诗学/Kenya Hara东方极简/Sagmeister实验先锋等）推荐3个差异化方向，展示24个预制showcase（8场景×3风格），并行生成3个视觉Demo让用户选。**交付后可选**：专家级5维度评审（哲学一致性/视觉层级/细节执行/功能性/创新性各打10分+修复清单）。"
+  },
+  {
     "name": "iconography-and-imagery",
     "family": "Cross-cutting",
     "description": "Reference-grade guide to building and shipping icon systems (grids, optical sizing, variable axes, SVG delivery) and imagery (aspect ratios, art direction, modern formats, performance) with copy-pasteable code, exact numbers, and cross-device rules."
+  },
+  {
+    "name": "imagegen-frontend-web",
+    "family": "Cross-cutting",
+    "description": "Use when generating image prompts or visual direction for premium website sections, landing pages, or frontend design references. Produces implementation-friendly section-by-section art direction instead of one generic full-page comp."
   },
   {
     "name": "inclusive-design",
@@ -105,9 +315,24 @@
     "description": "The inclusive-design philosophy and practice — Microsoft's 3 principles + Persona Spectrum, the social model of disability as mismatch, and deep cognitive, neurodivergent, sensory, cultural, economic, and age inclusion patterns that go beyond WCAG conformance."
   },
   {
+    "name": "information-architecture-and-navigation",
+    "family": "Cross-cutting",
+    "description": "Reference-grade guide to information architecture and navigation — organization/labeling/navigation/search systems, organization schemes, taxonomy and hierarchy depth-vs-breadth, every nav pattern per device, wayfinding, search UX, and the research methods (card sorting, tree testing, first-click) that prove findability."
+  },
+  {
     "name": "interaction-and-motion",
     "family": "Cross-cutting",
     "description": "Reference-grade motion and micro-interaction system — duration scales, easing tokens, choreography, modern CSS (view transitions, scroll-driven, @starting-style, linear()), performance, and accessibility for any screen on any platform."
+  },
+  {
+    "name": "interaction-design-fundamentals",
+    "family": "Cross-cutting",
+    "description": "Use when starting a new product or feature concept before any screens exist, when a design keeps optimizing tasks or workflow steps but users still dislike it, when \"the user\" in a discussion is vague, shifting, or convenient (the elastic user), when justifying a persona or checking a design against edge cases, when deciding whether a control should be an idiom, a metaphor, or exposed literally as implementation, or when user confusion traces to a mismatch between how a system works and how it presents itself."
+  },
+  {
+    "name": "internationalization-and-localization",
+    "family": "Cross-cutting",
+    "description": "Reference-grade guide to building locale-ready UIs — i18n vs l10n vs translation, text expansion, RTL/bidi with CSS logical properties and :dir(), locale formatting via Intl, ICU MessageFormat pluralization, script typography, cultural imagery, and a real translation workflow with pseudolocalization."
   },
   {
     "name": "laws-of-ux-and-psychology",
@@ -130,14 +355,104 @@
     "description": "Design engineering principles for making interfaces feel polished. Use when building UI components, reviewing frontend code, implementing animations, hover states, shadows, borders, typography, micro-interactions, enter/exit animations, or any visual detail work. Triggers on UI polish, design details, \"make it feel better\", \"feels off\", stagger animations, border radius, optical alignment, font smoothing, tabular numbers, image outlines, box shadows."
   },
   {
-    "name": "polish",
+    "name": "managing-brand-assets",
     "family": "Cross-cutting",
-    "description": "Systematic optimization pass that checks every dimension in one shot: dead code, bundle size, performance, security, accessibility, SEO, error handling, duplication, naming. Use when someone says: is this the best it can be, can it be improved, nothing else to improve."
+    "description": "Use when launching a new or changed brand identity, rebranding or merging entities, planning an internal vs external rollout, building employee brand champions, standing up an online brand center or DAM, writing brand guidelines or a brand book, or deciding what content the standards must cover to keep the brand consistent over time."
   },
   {
-    "name": "tufte",
+    "name": "onboarding-and-empty-states",
     "family": "Cross-cutting",
-    "description": "The complete Edward Tufte canon (VDQI, Envisioning Information, Visual Explanations, Beautiful Evidence, Seeing With Fresh Eyes) as one skill — apply when designing, reviewing, or auditing any chart, dashboard, data graphic, statistical graphic, table, map, timetable, diagram, or slide deck; covers graphical excellence and integrity (Lie Factor), data-ink ratio and chartjunk removal, data density, small multiples, sparklines, micro/macro readings, layering and separation, color for information, typography for data, causal and analytical design, evidence corruption, links/arrows, mapped pictures, confections, and PowerPoint cognitive-style critique."
+    "description": "Reference-grade guide to designing every state a view can be in — ideal, empty (first-use vs cleared vs no-results), loading, partial, error, offline, success, blocked, and zero-results — plus first-run onboarding that drives activation to the aha moment through show-don't-tell, just-in-time guidance, seed data, progress checklists, and contextual permission priming."
+  },
+  {
+    "name": "open-design-landing",
+    "family": "Cross-cutting",
+    "description": "Produce a world-class single-page editorial landing site in the Atelier Zero visual language (Monocle / Apartamento / Études editorial collage) — the same aesthetic Open Design uses for its own marketing surface. The agent fills a typed `inputs.json` from a brand brief, optionally generates 16 collage assets via gpt-image-2, then runs a pure-function composer that emits a self-contained HTML file; a separate path can mirror the Astro marketing site in `apps/landing-page/`. Drop-in scroll-reveal motion and a Headroom-style sticky nav are wired automatically."
+  },
+  {
+    "name": "open-design-landing-deck",
+    "family": "Cross-cutting",
+    "description": "Produce a single-file slide deck in the Atelier Zero visual language (warm-paper background, italic-serif emphasis spans, coral terminating dots, surreal collage plates) — Open Design's brand deck recipe. The deck uses **horizontal magazine-style swipe pagination** (←/→, wheel, swipe), a per-slide chrome strip with brand mark and slide counter, an ESC overview grid, a coral progress bar, and inherits the canonical stylesheet + 16-slot image library from the sister `open-design-landing` skill."
+  },
+  {
+    "name": "performance-and-perceived-speed",
+    "family": "Cross-cutting",
+    "description": "Reference-grade guide to performance as a UX concern — Core Web Vitals (LCP/INP/CLS with concrete budgets and fixes), perceived-performance technique (optimistic UI, skeletons vs spinners, instant feedback, prefetch on intent), loading-state and image/font design, and field-vs-lab measurement at p75."
+  },
+  {
+    "name": "plan-design-review",
+    "family": "Cross-cutting",
+    "description": "Designer's eye plan review — interactive, like CEO and Eng review. Rates each design dimension 0-10, explains what would make it a 10, then fixes the plan to get there. Works in plan mode. For live site visual audits, use /design-review. Use when asked to \"review the design plan\" or \"design critique\". Proactively suggest when the user has a plan with UI/UX components that should be reviewed before implementation. (gstack)"
+  },
+  {
+    "name": "platform-conventions",
+    "family": "Cross-cutting",
+    "description": "Reference guide to native UI conventions across iOS (Apple HIG), Android (Material 3), macOS, Windows 11 Fluent, and web — with concrete numbers, comparison tables, and when to adapt vs. when to ship a custom cross-platform brand system."
+  },
+  {
+    "name": "platform-design",
+    "family": "Cross-cutting",
+    "description": "300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps. Useful when shipping a single design across iOS, Android, and the web."
+  },
+  {
+    "name": "portfolio",
+    "family": "Cross-cutting",
+    "description": "Plan, build, critique, update, or ship a professional design portfolio as one evidence-backed system. Use when the user invokes /portfolio; needs portfolio positioning, project inventory and selection, personal brand, case studies, homepage/about/contact copy, information architecture, visual direction, website implementation, accessibility, review, or publishing; or wants to turn scattered work into a coherent portfolio for a specific role, client, or audience."
+  },
+  {
+    "name": "replica-design",
+    "family": "Cross-cutting",
+    "description": "Rebuilds an app's design system for a clone: colour roles, type scale, spacing, radius, shadows and every component with its states, as design tokens plus component specs, with original assets instead of the target's logos, icons, illustrations or licensed fonts. Includes a WCAG contrast checker. Use when the user says \"match the design\", \"rebuild the design system\", \"get the colours and fonts\", \"make it look like X\", \"design tokens for my clone\", or after /replica-architect."
+  },
+  {
+    "name": "responsive-and-multi-device",
+    "family": "Cross-cutting",
+    "description": "Reference-grade playbook for responsive and adaptive design across every screen class — phone, tablet, laptop, desktop, TV, watch, foldable — using mobile-first breakpoints, fluid clamp() type, container queries, logical properties, and dvh/safe-area viewport handling."
+  },
+  {
+    "name": "service-design-fundamentals",
+    "family": "Cross-cutting",
+    "description": "Use when a product or feature spans multiple channels or touchpoints (web, phone, post, email, in-person), when a fix keeps failing at a handoff between teams, systems, or organisations, when a user's complaint is about the overall journey rather than one screen, when scoping what a \"service\" actually is versus what one team happens to own, or when consistency across channels is breaking down."
+  },
+  {
+    "name": "swiftui-design",
+    "family": "Cross-cutting",
+    "description": "SwiftUI 前端设计 skill — anti AI-slop rules, design direction advisor, brand asset protocol, and five-dimension review. Works with Claude Code, Cursor, Codex, and OpenCode."
+  },
+  {
+    "name": "swiss-design",
+    "family": "Cross-cutting",
+    "description": "Enforce Swiss design principles - reduce visual noise, remove harsh borders"
+  },
+  {
+    "name": "technical-microcopy-editor",
+    "family": "Cross-cutting",
+    "description": "Run an accuracy, clarity, and brevity edit on technical design case-study copy. Use when prose contains vague UX jargon, imprecise system claims, passive voice, inconsistent terms, inflated ownership, unsupported metrics, long captions, or when the draft should become materially shorter without losing quantitative evidence or technical meaning."
+  },
+  {
+    "name": "typography-system",
+    "family": "Cross-cutting",
+    "description": "Reference-grade guide to building a cross-platform type system — modular/fluid scales, leading & measure, pairing, variable fonts, OpenType, baseline rhythm, accessible ramps, and the tokens that ship it."
+  },
+  {
+    "name": "ui-rules",
+    "family": "Cross-cutting",
+    "description": "Use when defining how a product's UI looks and behaves — layout, cards, buttons, badges, typography — so every page feels like one product instead of the agent inventing a new style each session."
+  },
+  {
+    "name": "ui-skills",
+    "family": "Cross-cutting",
+    "description": "Opinionated, evolving constraints to guide agents when building interfaces. Useful for keeping output coherent across many small UI pieces."
+  },
+  {
+    "name": "ui-tokens",
+    "family": "Cross-cutting",
+    "description": "Use when setting up a project's visual primitives — colors, spacing, radii, type scale — as variables, so the agent never hard-codes hex values or invents inconsistent spacing across pages."
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "family": "Cross-cutting",
+    "description": "UI/UX design patterns and best practices. Pattern library + heuristic checks for shipping clean, usable interfaces."
   },
   {
     "name": "usability-heuristics",
@@ -158,6 +473,206 @@
     "name": "visual-qa",
     "family": "Cross-cutting",
     "description": "Gate on any claim that visual work is done: capture a real screenshot with the standing capture scripts and look at it before saying done. Triggers whenever a UI/visual change is claimed complete, fixed, or matching a design. Not for code-only questions."
+  },
+  {
+    "name": "web-design-guidelines",
+    "family": "Cross-cutting",
+    "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\"."
+  },
+  {
+    "name": "tufte",
+    "family": "Data visualization",
+    "description": "Use when invoked by name (/tufte in Claude Code, $tufte in Codex, or 'tufte' in any agent), or when creating, reviewing, or auditing any data display — chart, graph, table, dashboard, map, timeline, sparkline, diagram, annotated image, slide deck, meeting doc, or evidence presentation — and it's unclear which tufte-* skill applies. Router for the 38-skill Edward Tufte pack."
+  },
+  {
+    "name": "tufte-aesthetics-and-technique",
+    "family": "Data visualization",
+    "description": "Use when refining or judging the look of a finished data graphic — aspect ratio and proportion, line weights, type choices, legend versus direct labels, integrating a graphic with its surrounding text — or when a chart is technically correct but ugly, portrait-shaped by software default, legend-dependent, set in clotted all-caps type, or exiled from the prose it belongs to. Not for data-integrity or chartjunk audits."
+  },
+  {
+    "name": "tufte-analytical-design",
+    "family": "Data visualization",
+    "description": "Use when designing, reviewing, or defending an evidence presentation — a report, dashboard, scientific figure, policy brief, or technical display — and a standard is needed for whether it assists reasoning; when arguing that a design choice follows from the intellectual task rather than from a template or tool; or when working through Minard's 1869 map as a reference implementation."
+  },
+  {
+    "name": "tufte-annotation-as-thinking",
+    "family": "Data visualization",
+    "description": "Use when an image, chart, scan, screenshot, diagram, or dashboard is about to ship without explanation on it; when writing captions, callouts, keys, figure legends, or marginalia; when reviewers cannot tell what they are looking at; when a display must carry a dispute, rebuttal, or provenance beside the evidence; or when designing two-reader formats, commentary layers, or annotated reference editions."
+  },
+  {
+    "name": "tufte-causal-reasoning-in-graphics",
+    "family": "Data visualization",
+    "description": "Use when building or critiquing any display whose job is to support a causal claim or a go/no-go decision — epidemic maps, risk scatterplots, failure analyses, treatment comparisons, policy charts — or when reviewing whether a graphic shows why something happened rather than merely when it happened."
+  },
+  {
+    "name": "tufte-chartjunk",
+    "family": "Data visualization",
+    "description": "Use when a chart, dashboard, or data graphic looks busy, shimmery, or over-decorated — crosshatch or pattern fills, heavy or doubled grid lines, 3-D extrusion, fake perspective, pictorial fills, drop shadows, or unexamined software-default styling — or when auditing any graphic before publication for marks that carry no data."
+  },
+  {
+    "name": "tufte-cognitive-style",
+    "family": "Data visualization",
+    "description": "Use when building, reviewing, or replacing a slide deck, briefing, or analytical presentation; when deciding between slides and a written report or handout; when a deck's density, bullet structure, or headline framing is in question; or when diagnosing how a presentation format degraded the reasoning it was supposed to carry."
+  },
+  {
+    "name": "tufte-color-in-information-design",
+    "family": "Data visualization",
+    "description": "Use when choosing or auditing color in a data graphic and something is off — rainbow scales on ordered data, more hues than a viewer can remember, saturated fields drowning small marks, key distinctions riding on color alone, adjacent pastels over large areas, phantom bands appearing at color boundaries, or color that decorates without labeling, measuring, or representing anything."
+  },
+  {
+    "name": "tufte-data-density",
+    "family": "Data visualization",
+    "description": "Use when a graphic feels sparse, oversized, or padded for one chart's worth of data — when deciding how much data a display should carry, how small it can shrink, whether a dense chart is really cluttered or just rich, or when choosing between one big chart, small multiples, and a dense table for a large dataset."
+  },
+  {
+    "name": "tufte-data-forensics",
+    "family": "Data visualization",
+    "description": "Use when an analysis, dataset, spreadsheet, model, benchmark, or research claim must be audited before it is trusted or acted on — deciding what to demand from a data supplier, tracing a number back to its measurement, screening for randomization, image, binning, or batch-effect failures, scoring a study's credibility, separating a forensic audit from data cleaning, or naming who paid for the answer."
+  },
+  {
+    "name": "tufte-data-ink-ratio",
+    "family": "Data visualization",
+    "description": "Use when a chart, graph, or dashboard looks cluttered, over-decorated, or 'busy' — heavy grids, filled bars, box frames, duplicate axes — or before shipping any statistical graphic. Covers Tufte's data-ink ratio, the two-pass erasure procedure, and converting frame/tick ink into data."
+  },
+  {
+    "name": "tufte-data-maps",
+    "family": "Data visualization",
+    "description": "Use when designing or auditing a map that carries data and something is off — a plan view spending both axes on geography the question does not need, poster-thin density that collapses on close inspection, ornament filling empty regions, one rigid scale forcing a choice between detail and overview, aggregation to political areas distorting the signal, or map small multiples restyled per panel."
+  },
+  {
+    "name": "tufte-disinformation-design",
+    "family": "Data visualization",
+    "description": "Use when auditing a chart, demo, interface, or vendor presentation for concealment tactics — masking, dazzle, decorative diversion, buried disclosures, presenter-dependent displays — when designing pictorial instructions that must show both the audience view and the hidden mechanism (flaps, cutaways, operator viewpoints), when verifying inherited or copied diagrams, or when structuring an honest technical reveal."
+  },
+  {
+    "name": "tufte-escaping-flatland",
+    "family": "Data visualization",
+    "description": "Use when a chart, map, dashboard, table, or display must carry more than two variables and the flat surface is running out of room — symptoms include fake 3-D or ornament standing in for data, one separate mark per variable, density so thin it invites suspicion, or uncertainty about which of Tufte's five envisioning methods (micro/macro, layering, small multiples, color, space-time narratives) the problem calls for."
+  },
+  {
+    "name": "tufte-evidence-corruption",
+    "family": "Data visualization",
+    "description": "Use when auditing an evidence presentation, research report, press release, or repackaged summary for corruption — passive-voice effects without causes, cherry-picked or culled data, model-search shopping, punning and overreaching claims, chartjunk, or a rage to conclude — and when deciding how much to trust a secondary or tertiary account of primary evidence."
+  },
+  {
+    "name": "tufte-graphical-competence",
+    "family": "Data visualization",
+    "description": "Use when diagnosing why a team, publication, or product keeps shipping weak or dishonest data graphics; when chart production is owned by art, brand, or marketing alone; when a brief claims the audience won't understand, statistics are boring, or 'if you have to explain it, don't use it'; when auditing what share of a report's displays are relational; or when deciding who must review a data display before it ships."
+  },
+  {
+    "name": "tufte-graphical-excellence",
+    "family": "Data visualization",
+    "description": "Use when designing a new data graphic, grading or reviewing an existing chart, or deciding whether data deserves a graphic at all — especially when a chart looks polished but feels thin, shows a single variable, forces a slow read, or when summary statistics are being offered in place of a plot of the actual data."
+  },
+  {
+    "name": "tufte-graphical-integrity",
+    "family": "Data visualization",
+    "description": "Use when designing, reviewing, or auditing any chart for truthfulness — truncated baselines, scaled pictograms, dual axes, perspective or 3-D effects, nominal-dollar time series, or any display where the visual effect may exceed the effect in the data. Covers the Lie Factor and Tufte's six principles of graphical integrity."
+  },
+  {
+    "name": "tufte-instructions-at-point-of-need",
+    "family": "Data visualization",
+    "description": "Use when guidance is being written into a manual, help center, onboarding tour, or README instead of into the place where the action happens; when users keep getting a step wrong despite documentation; when designing signage, wayfinding, labels, or checklists; when a decision tree is growing branches; or when glare, reflections, or screen placement degrade a display in a real working environment."
+  },
+  {
+    "name": "tufte-integration-of-modes",
+    "family": "Data visualization",
+    "description": "Use when deciding how a document places its words, numbers, images, tables, and diagrams — figure placement, captions, appendices, plates or color sections, cross-reference numbering — or when a report, book, guide, or interface separates evidence by mode and readers have to chase links between parts to reconstruct a single argument."
+  },
+  {
+    "name": "tufte-layering-and-separation",
+    "family": "Data visualization",
+    "description": "Use when a display's layers fight each other — grids louder than the data, vibrating or shimmering edges, boxed words with white halos, moire beating between overlapping patterns, every element at one equal visual weight, or labels breeding bright stripes against the marks they name. Applies to any surface stacking data over scaffolding: maps, tables, timetables, dashboards, dense diagrams."
+  },
+  {
+    "name": "tufte-link-differentiation",
+    "family": "Data visualization",
+    "description": "Use when designing or critiquing any diagram that ties nouns together with lines — flow charts, networks, webs, trees, cladograms, org charts, project or parse trees, influence and causal diagrams — and the connectors need to carry relationship type, direction, strength, certainty, or mechanism; also when auditing what a diagram's missing links silently claim."
+  },
+  {
+    "name": "tufte-lists",
+    "family": "Data visualization",
+    "description": "Use when a backlog, nav menu, settings screen, tag system, or taxonomy is ordered alphabetically or by inherited default; when a hierarchy runs past 2 levels and users call it complicated; when checklist items were chosen without asking what was excluded; when a style sheet or linter fights a list's spacing; when pros/cons or comparisons need a 2-D array; or when a list of nouns is hiding agency that verbs would show."
+  },
+  {
+    "name": "tufte-mapped-pictures",
+    "family": "Data visualization",
+    "description": "Use when preparing or auditing an image meant to serve as evidence — a photograph, scientific micrograph, satellite or astronomical picture, diagram, drawing, or painting — and it needs measurement scales, a coordinate grid, or labels; also when judging whether a mapping or overlay laid on top of an image is a credible explanation or an unfalsifiable one."
+  },
+  {
+    "name": "tufte-meetings-and-documents",
+    "family": "Data visualization",
+    "description": "Use when a slide deck is scheduled for a decision meeting, design review, PRD review, or briefing; when planning a meeting's time budget, agenda, or pre-read; when pre-reads go out by email and nobody reads them; when a talk to a large audience needs a handout; when you are the low-power party who keeps getting interrupted; or when choosing between presenting a thing and circulating a document about it."
+  },
+  {
+    "name": "tufte-micro-macro-readings",
+    "family": "Data visualization",
+    "description": "Use when a dense display must read at two scales at once and is failing at either — the glance shows no pattern, close inspection yields no individual values, detail is being stripped to 'reduce clutter,' data is fanned thinly across many pages or slides, or an ordering choice (alphabetical vs. meaningful) is severing individual marks from the aggregate story."
+  },
+  {
+    "name": "tufte-multifunctioning-elements",
+    "family": "Data visualization",
+    "description": "Use when a chart's frames, grids, axes, ticks, or labels carry no data — round-number axes, arbitrary grid lines, blank rectangular frames — or when more variables must be encoded without adding ink; also when choosing or reviewing range-frames, dot-dash-plots, quartile plots, white grids, rug plots, or any element asked to do two display jobs at once."
+  },
+  {
+    "name": "tufte-narrative-and-sequence",
+    "family": "Data visualization",
+    "description": "Use when designing or reviewing visual explanations of process, motion, causality, or change — instructional diagrams, animation stills, step-by-step guides, motion multiples, field guides, or technical presentations — or when auditing an image-based display for missing scales, hidden data, or misleading sequence."
+  },
+  {
+    "name": "tufte-parallelism",
+    "family": "Data visualization",
+    "description": "Use when designing comparison views, before/after UI, diff displays, overlays, synchronized media panels, identification guides, field guides, or any layout that sets two or more things side by side — or when reviewing a comparison for mismatched scales, broken registration, stacked-in-time sequences, or labels relayed through codes."
+  },
+  {
+    "name": "tufte-presentation-of-artifacts",
+    "family": "Data visualization",
+    "description": "Use when deciding or reviewing how finished work is displayed — mounts, pedestals, frames, packaging, app-store screenshots, portfolio case-study staging, dashboard chrome, demo wrappers; when display apparatus added after completion competes with the work, covers a maker's mark or attribution, or leaves a visible seam between work and its ground; or when auditing what fraction of visual space presentation chrome consumes."
+  },
+  {
+    "name": "tufte-redundant-encoding",
+    "family": "Data visualization",
+    "description": "Use when deciding whether a variable should ride on more than one visual channel, or when a display shows symptoms of getting that wrong — hue-only encoding that dies in grayscale or for color-deficient viewers, channels colliding into moire or 1+1=3 noise, a second encoding that buys no robustness or separation, or cyclic data severed at an arbitrary boundary such as midnight."
+  },
+  {
+    "name": "tufte-small-multiples",
+    "family": "Data visualization",
+    "description": "Use when comparing the same measurement across many conditions, categories, times, or places — when an overlaid chart drowns in crossing lines, an animation or slideshow forces comparison from memory, panels auto-scale to different ranges, or a faceted/trellis/grid layout is being designed or reviewed for panel size, ordering, borders, and shared scales."
+  },
+  {
+    "name": "tufte-space-time-graphics",
+    "family": "Data visualization",
+    "description": "Use when data records movement or development through space and time — transit schedules, single-track planning, orbital or biological trajectories, race standings, motion or dance notation — especially when a numeric timetable is hiding conflicts, dwell, or congestion, slopes are corrupted by equally spaced stations, a dark grid is burying the lines, or a daily cycle is cut off at midnight."
+  },
+  {
+    "name": "tufte-sparklines",
+    "family": "Data visualization",
+    "description": "Use when a number, table, or dashboard metric needs its history shown in the space of a word; when embedding data graphics in prose, tables, or clinical, financial, sports, and scientific displays; when choosing sparkline aspect ratio, color, or anchoring method; or when arguing for higher information density against low-resolution charts and slides."
+  },
+  {
+    "name": "tufte-tables-and-text-tables",
+    "family": "Data visualization",
+    "description": "Use when choosing between a sentence, text-table, table, semi-graphic, or chart for a set of numbers; when ~20 or fewer values are about to become a graphic; when designing or auditing any data table — row order, clustering, rules, alignment; when dozens of little bar or pie charts could collapse into one dense reference table; or when a table needs graphical properties: slopes, value-glyphs, or data-proportional spacing."
+  },
+  {
+    "name": "tufte-typography-for-data",
+    "family": "Data visualization",
+    "description": "Use when setting type that carries data — chart labels, axis titles, table headers, legends, captions, schedules, maps, dashboards, or numeric columns; when a legend, key, or letter-coded caption is being added; when linebreaks, alignment, or column width are being decided by a grid or style sheet rather than by content; when choosing a typeface or weight for small or dense text; or when a display's aspect ratio is being set by a default."
+  },
+  {
+    "name": "tufte-visual-confections",
+    "family": "Data visualization",
+    "description": "Use when designing explanatory posters, mixed-media dashboards, infographic narratives, onboarding scenes, kiosk or content-first interface screens, or title/cover art that must argue rather than decorate — or when judging whether an assembled composition of heterogeneous images reasons, lists, and narrates or merely juxtaposes."
+  },
+  {
+    "name": "tufte-visual-index",
+    "family": "Data visualization",
+    "description": "Use when back matter, a reference list, an appendix, a component library, a design-system doc, an asset registry, a figure list, a research repository, a changelog, or a portfolio archive has become an alphabetical wall of strings nobody browses — or when deciding how to order and key a reference apparatus so readers can recognize entries by sight and by position instead of searching for an exact string."
+  },
+  {
+    "name": "tufte-visual-thinking",
+    "family": "Data visualization",
+    "description": "Use when a display, interface, model, or taxonomy is being accepted in its inherited form; when a default format, style sheet, grid, or chart type is chosen by convention rather than by content; when 3D reality is being flattened into a 2D model; when a claim needs tracing to primary measurement; when links or arrows are unlabeled; or when a reviewer asks how a claim is really known."
   },
   {
     "name": "dec",
@@ -287,7 +802,7 @@
   {
     "name": "ios-color-and-materials",
     "family": "iOS (native)",
-    "description": "iOS semantic system colors, dark mode, and material levels per Apple HIG (iOS 26 shipping baseline; iOS 27 / WWDC 2026 current cycle). Covers why you never hard-code system color values, the system vs grouped background sets, label/separator colors, dark mode base-vs-elevated + the 4.5:1/7:1 contrast floors, the four standard material levels + vibrancy, Liquid Glass color rules (incl. the iOS 27 v2 material tuning + user transparency slider), and Display P3. Use when choosing colors, backgrounds, or materials for any native iOS screen."
+    "description": "iOS semantic system colors, dark mode, and material levels per Apple HIG (current iOS 26). Covers why you never hard-code system color values, the system vs grouped background sets, label/separator colors, dark mode base-vs-elevated + the 4.5:1/7:1 contrast floors, the four standard material levels + vibrancy, Liquid Glass color rules, and Display P3. Use when choosing colors, backgrounds, or materials for any native iOS screen."
   },
   {
     "name": "ios-components",
@@ -312,7 +827,7 @@
   {
     "name": "ios-liquid-glass-swiftui",
     "family": "iOS (native)",
-    "description": "iOS 26/27 Liquid Glass design language + the SwiftUI APIs that implement it, sourced from Apple's WWDC25 sessions 219/323, the WWDC26 Liquid Glass v2 refinements, and developer.apple.com. Covers the functional-layer-over-content mental model, regular vs clear variants, glass-on-glass/over-tint don'ts, the floating tab bar, scroll edge effects, concentric corners, the user transparency slider, the appearsActive inactive-window dimming, accessibility behavior, and a verified-vs-community API table. Use when building or reviewing any iOS 26/27 native screen's chrome, materials, or glass effects."
+    "description": "iOS 26 Liquid Glass design language + the SwiftUI APIs that implement it, sourced from Apple's WWDC25 sessions 219/323 and developer.apple.com. Covers the functional-layer-over-content mental model, regular vs clear variants, glass-on-glass/over-tint don'ts, the floating tab bar, scroll edge effects, concentric corners, accessibility behavior, and a verified-vs-community API table. Use when building or reviewing any iOS 26 native screen's chrome, materials, or glass effects."
   },
   {
     "name": "ios-motion-and-animation",
@@ -322,12 +837,12 @@
   {
     "name": "ios-sf-symbols-and-icons",
     "family": "iOS (native)",
-    "description": "SF Symbols usage (weights, scales, the four rendering modes, fill-vs-outline variants, animations, SF Symbols 7 gradients/Draw + SF Symbols 8, accessibility labels, version-gating) and iOS 26/27 app icons (layered Liquid Glass design, Icon Composer + Icon Composer 2 refraction, square-unmasked layers, the six appearances, specs) per Apple HIG. Use when picking icons, choosing rendering modes, or producing an app icon for a native iOS app."
+    "description": "SF Symbols usage (weights, scales, the four rendering modes, fill-vs-outline variants, animations, SF Symbols 7 gradients/Draw, accessibility labels, version-gating) and iOS 26 app icons (layered design, Icon Composer, square-unmasked layers, the six appearances, specs) per Apple HIG. Use when picking icons, choosing rendering modes, or producing an app icon for a native iOS app."
   },
   {
     "name": "ios-typography",
     "family": "iOS (native)",
-    "description": "iOS typography applied — the SF family system (SF Pro / Pro Rounded / Mono / New York), Dynamic Type built-in text styles + their point sizes, weights to prefer/avoid, type pairing and label-vs-value hierarchy for a minimal health/nutrition app, tabular/monospaced digits for data, and the concrete SwiftUI font APIs. Use when setting any type on a native iOS screen or building a type scale."
+    "description": "iOS typography applied — the SF family system (SF Pro / Pro Rounded / Mono / New York), Dynamic Type built-in text styles + their point sizes, weights to prefer/avoid, type pairing and label-vs-value hierarchy for data-rich screens, tabular/monospaced digits for data, and the concrete SwiftUI font APIs. Use when setting any type on a native iOS screen or building a type scale."
   },
   {
     "name": "ios-widgets-and-live-activities",
@@ -337,7 +852,282 @@
   {
     "name": "ios26-hig-patterns",
     "family": "iOS (native)",
-    "description": "iPhone-specific Apple Human Interface Guidelines, iOS 26 (Liquid Glass) baseline through iOS 27 (WWDC 2026, Liquid Glass v2) — the floating tab bar and how content scrolls under it, scroll-to-minimize nav/tab bars, resizable iPhone apps, navigation/sheets/presentation detents, SF Symbols + Dynamic Type + safe areas, control styles, 44pt touch targets, and the concrete SwiftUI modifiers that implement each. Use when building or reviewing any native iPhone screen; pairs with platform-conventions (cross-platform) and components-and-states."
+    "description": "iPhone-specific Apple Human Interface Guidelines for iOS 26 (Liquid Glass) — the floating tab bar and how content scrolls under it, navigation/sheets/presentation detents, SF Symbols + Dynamic Type + safe areas, control styles, 44pt touch targets, and the concrete SwiftUI modifiers that implement each. Use when building or reviewing any native iPhone screen; pairs with platform-conventions (cross-platform) and components-and-states."
+  },
+  {
+    "name": "folio-application-scan",
+    "family": "Portfolio",
+    "description": "Test whether a product-design or UX-research case study communicates a credible hiring story during a fast application-stage scan. Use when a recruiter-facing case study is too long, gets few callbacks, depends on narration, leads with process or screens, or needs a concise stage-setting, problem, role, direction, and impact structure."
+  },
+  {
+    "name": "folio-check",
+    "family": "Portfolio",
+    "description": "Audit, restructure, or review a product-design or UX-research portfolio for hiring conversion using Lena Kul's application-stage and interview deep-dive case-study skeleton. Use when a user invokes /folio-check or $folio-check; says their portfolio is not getting callbacks; asks whether a case study is recruiter-ready, hiring-manager-ready, too visual, too long, unclear, weak on ownership, weak on impact, or missing proof; or needs a prioritized portfolio critique rather than a visual redesign."
+  },
+  {
+    "name": "folio-deep-dive",
+    "family": "Portfolio",
+    "description": "Audit or restructure a product-design or UX-research case study for a hiring-manager interview deep dive. Use when a presentation needs clearer rationale, hypotheses, trade-offs, failed concepts, stakeholder tension, research insights, constraints, solution proof, outcomes, impact, reflection, or a narrative that can support live discussion."
+  },
+  {
+    "name": "folio-impact-check",
+    "family": "Portfolio",
+    "description": "Audit portfolio claims by separating outputs, outcomes, measured impact, and early impact signals. Use when a case study has no metrics, labels deliverables as impact, confuses what shipped with what changed, makes unsupported ROI claims, or needs credible user, business, team, process, risk, opportunity, or hypothesis evidence."
+  },
+  {
+    "name": "folio-ownership-check",
+    "family": "Portfolio",
+    "description": "Audit and rewrite portfolio role statements so ownership, scope, influence, initiation, collaboration, and seniority are explicit. Use when a case study says only \"I made wireframes,\" lists deliverables or tools, overuses \"we,\" obscures individual contribution, or needs to demonstrate self-directed senior-level work without overstating authorship."
+  },
+  {
+    "name": "folio-proof-check",
+    "family": "Portfolio",
+    "description": "Audit whether a portfolio shows the final solution with the right evidence for product-design or UX-research hiring. Use when a case study contains too many unexplained screens, decorative mockups, no annotations, no working behavior, a research project with no visible decision change, or visuals that do not reveal what the candidate changed."
+  },
+  {
+    "name": "body-text-and-reading",
+    "family": "Typography",
+    "description": "Use when setting or fixing running text meant to be read continuously — article bodies, documentation, long-form pages, onboarding copy, email. Also use when readers report eye strain, losing their place, re-reading lines, or text that \"feels dense\", and when choosing body size, line-height, or measure."
+  },
+  {
+    "name": "color-and-icon-fonts",
+    "family": "Typography",
+    "description": "Use when type needs to be more than one flat colour, or when glyphs carry non-letter meaning — layer fonts, colour fonts (COLRv1, OT-SVG, bitmap), CSS font-palette, icon fonts, emoji. Also use when deciding between an icon font and SVG, when a colour font renders as flat black, or when emoji or icons break in a screen reader."
+  },
+  {
+    "name": "design-token-generation",
+    "family": "Typography",
+    "description": "Use when turning typographic decisions into tokens, variables, or theme config — naming a type scale, structuring font/size/weight/line-height tokens, exporting to CSS/Tailwind/Style Dictionary/iOS/Android, or fixing a token set that has drifted into arbitrary values. Also use when design and code disagree about what the type scale actually is."
+  },
+  {
+    "name": "editorial-web-typography",
+    "family": "Typography",
+    "description": "Use when designing article, long-form, marketing, or art-directed pages — pull quotes, drop caps, captions, bylines, subheads, figures, footnotes, hero compositions. Also use when an article template feels flat and undifferentiated, or when a page needs expressive typographic voice without sacrificing readability."
+  },
+  {
+    "name": "font-loading-and-performance",
+    "family": "Typography",
+    "description": "Use when shipping webfonts — choosing formats, subsetting, preloading, setting font-display, eliminating FOUT/FOIT, or fixing layout shift (CLS) caused by font swap. Also use when fonts are slow, text is invisible on load, the page jumps when fonts arrive, or Core Web Vitals flag font-related shift."
+  },
+  {
+    "name": "hierarchy-and-scale",
+    "family": "Typography",
+    "description": "Use when building or fixing a type scale, choosing heading sizes, or when a screen's importance ordering is unclear — everything looks the same weight, users miss the primary action, or headings compete. Also use when a design has drifted into a dozen ad-hoc font sizes."
+  },
+  {
+    "name": "international-typography",
+    "family": "Typography",
+    "description": "Use whenever type will render in a non-Latin script or a language other than English — Arabic, Hebrew, CJK, Indic, Cyrillic, Greek, Thai. Also use for bidirectional text, vertical writing, localisation-driven layout breakage, font stacks for multiple scripts, and any assumption that Latin typographic rules generalise."
+  },
+  {
+    "name": "microtypography",
+    "family": "Typography",
+    "description": "Use when text is technically correct but reads poorly — uneven word spacing, rivers, bad rags, orphans and widows, awkward hyphenation, loose or tight tracking, wrong quote marks and dashes, cramped all-caps. Also use when a design \"feels cheap\", \"looks AI-generated\", or \"something is off\" and the cause is spacing detail rather than font choice."
+  },
+  {
+    "name": "motion-typography",
+    "family": "Typography",
+    "description": "Use when type moves or changes over time — animated headlines, kinetic type, text transitions, animated or responsive logotypes, scroll-driven text effects, typing/counting animations, variable-font axis animation, or loading and streaming text. Also use when motion is making text hard to read, causing discomfort, or failing reduced-motion and accessibility requirements."
+  },
+  {
+    "name": "responsive-typography",
+    "family": "Typography",
+    "description": "Use when type must adapt across viewports, containers, or devices — fluid sizing with clamp(), breakpoint jumps, text that overflows or shrinks illegibly on mobile, headings that wrap badly, or a scale that works on desktop and collapses on phone. Also use when building a type system intended to be resolution-independent."
+  },
+  {
+    "name": "type",
+    "family": "Typography",
+    "description": "Use when the user invokes /type, or when any task involves setting, choosing, scaling, spacing, loading, tokenizing, auditing, or critiquing type — a font choice, a type scale, body copy, headings, a data table, a UI label, responsive text, webfont performance, or non-Latin script. Also use when a screen \"looks off\" and the cause may be typographic. Dispatcher that routes to the focused typography-* skills."
+  },
+  {
+    "name": "type-foundations",
+    "family": "Typography",
+    "description": "Use when typographic vocabulary or first principles are needed — what an em actually is, font vs typeface, leading vs line-height, points vs pixels, how CSS units relate, what the em square means. Also use when someone is confidently using a term incorrectly, or when an explanation needs grounding before a decision is made."
+  },
+  {
+    "name": "typeface-anatomy",
+    "family": "Typography",
+    "description": "Use when reading a specimen, naming letterform parts, or explaining why two typefaces differ — apertures, counters, terminals, stroke contrast, axis, x-height, proportions. Also use when a font choice needs to be justified from visible evidence rather than vibes, or when comparing candidates that \"look basically the same\"."
+  },
+  {
+    "name": "typeface-pairing",
+    "family": "Typography",
+    "description": "Use when combining two or more typefaces — heading plus body, display plus UI, adding a face to an existing system, or diagnosing a pairing that \"clashes\" or \"looks the same\". Also use when deciding whether a second typeface is needed at all."
+  },
+  {
+    "name": "typeface-selection",
+    "family": "Typography",
+    "description": "Use when choosing or replacing a typeface — \"which font should we use\", evaluating candidates, building a type palette, or replacing a face that isn't working. Also use when a font must carry a brand tone, survive small sizes, support extra scripts, or fit a licensing and performance budget."
+  },
+  {
+    "name": "typography-accessibility",
+    "family": "Typography",
+    "description": "Use whenever type carries information — always co-load this with body text, UI, and editorial typography work. Specifically for contrast, 200% zoom, user text-spacing overrides, Dynamic Type, dyslexia and low-vision needs, screen-reader compatibility, images of text, and any claim that typography is \"accessible\"."
+  },
+  {
+    "name": "typography-audit",
+    "family": "Typography",
+    "description": "Use when systematically reviewing existing typography against criteria — \"check this page\", \"audit our type\", pre-launch review, design-system compliance, or inherited work of unknown quality. Produces a pass/fail finding list with evidence. Use typography-critique instead when the question is about taste rather than compliance."
+  },
+  {
+    "name": "typography-critique",
+    "family": "Typography",
+    "description": "Use when the question is quality or taste rather than compliance — \"is this any good\", \"does this feel right\", \"why does this look generic or AI-generated\", art-direction review, or judging whether a typographic risk pays off. Use typography-audit instead when checking against defined criteria."
+  },
+  {
+    "name": "typography-layout-systems",
+    "family": "Typography",
+    "description": "Use when composing type in space rather than sizing it — deciding how a poster, hero, editorial spread, dashboard, or landing page is structurally organized. Also use when a layout feels arbitrary, elements float without relationship, a grid is being applied by reflex, or a composition needs deliberate tension or movement."
+  },
+  {
+    "name": "ui-component-typography",
+    "family": "Typography",
+    "description": "Use when setting type inside interface components — buttons, labels, inputs, form errors, navigation, badges, tooltips, tables, dense dashboards. Also use when numbers jitter in a table, labels wrap unpredictably, UI text is illegible at small sizes, or a component's text breaks in another language."
+  },
+  {
+    "name": "variable-fonts",
+    "family": "Typography",
+    "description": "Use when working with variable fonts — choosing between variable and static files, using weight/width/optical-size/slant axes, setting font-variation-settings vs standard properties, animating axes, or deciding whether a variable font actually saves bytes. Also use when a variable font renders wrong or ignores its axes."
+  },
+  {
+    "name": "nng-accessibility-audit",
+    "family": "Usability",
+    "description": "Run accessibility-focused UX audits using usability + assistive-technology-first checks."
+  },
+  {
+    "name": "nng-agile-ux",
+    "family": "Usability",
+    "description": "Integrate UX work into agile delivery with lightweight research and decision gates."
+  },
+  {
+    "name": "nng-application-design",
+    "family": "Usability",
+    "description": "Audit application UX for task efficiency, clarity, state handling, and error prevention."
+  },
+  {
+    "name": "nng-b2b-application-ux",
+    "family": "Usability",
+    "description": "Audit complex B2B app workflows for efficiency, learnability, and error prevention."
+  },
+  {
+    "name": "nng-content-strategy",
+    "family": "Usability",
+    "description": "Assess UX content strategy across clarity, scannability, and task completion."
+  },
+  {
+    "name": "nng-corporate-website-ux",
+    "family": "Usability",
+    "description": "Evaluate corporate website UX for trust, clarity, findability, and conversion pathways."
+  },
+  {
+    "name": "nng-design-process-ops",
+    "family": "Usability",
+    "description": "Define pragmatic UX design process in agile delivery without losing research rigor."
+  },
+  {
+    "name": "nng-ecommerce-ux",
+    "family": "Usability",
+    "description": "Evaluate ecommerce UX across browse, compare, cart, checkout, and post-purchase."
+  },
+  {
+    "name": "nng-email-ux",
+    "family": "Usability",
+    "description": "Optimize email UX for readability, action rate, and cross-device behavior."
+  },
+  {
+    "name": "nng-eyetracking-insights",
+    "family": "Usability",
+    "description": "Apply eye-tracking-informed attention patterns to layout and priority decisions."
+  },
+  {
+    "name": "nng-information-architecture",
+    "family": "Usability",
+    "description": "Evaluate IA quality: grouping, labeling, hierarchy, and findability."
+  },
+  {
+    "name": "nng-interaction-design",
+    "family": "Usability",
+    "description": "Review interaction design for affordance, feedback, control, and consistency."
+  },
+  {
+    "name": "nng-international-users",
+    "family": "Usability",
+    "description": "Adapt UX for international audiences across language, locale, and cultural expectations."
+  },
+  {
+    "name": "nng-intranet-ux",
+    "family": "Usability",
+    "description": "Assess intranet usability for internal findability, governance, and productivity."
+  },
+  {
+    "name": "nng-journey-management",
+    "family": "Usability",
+    "description": "Map cross-silo journeys and prioritize improvements by customer impact and feasibility."
+  },
+  {
+    "name": "nng-managing-ux-teams",
+    "family": "Usability",
+    "description": "Operational guidance for managing UX teams, roles, workflows, and quality standards."
+  },
+  {
+    "name": "nng-mobile-tablet-ux",
+    "family": "Usability",
+    "description": "Audit mobile/tablet UX for ergonomics, speed, and task flow continuity."
+  },
+  {
+    "name": "nng-navigation-audit",
+    "family": "Usability",
+    "description": "Audit global/local navigation and wayfinding for desktop/mobile."
+  },
+  {
+    "name": "nng-nonprofit-website-ux",
+    "family": "Usability",
+    "description": "Audit nonprofit websites for mission clarity, donation flow, trust, and storytelling."
+  },
+  {
+    "name": "nng-research-method-selector",
+    "family": "Usability",
+    "description": "Choose the right UX research method based on risk, stage, and question type."
+  },
+  {
+    "name": "nng-search-ux",
+    "family": "Usability",
+    "description": "Audit onsite search UX quality from query entry through results refinement."
+  },
+  {
+    "name": "nng-social-media-ux",
+    "family": "Usability",
+    "description": "Design and evaluate social UX flows for engagement quality and safety."
+  },
+  {
+    "name": "nng-strategy-ux",
+    "family": "Usability",
+    "description": "Translate business strategy into UX priorities, roadmap bets, and measurable outcomes."
+  },
+  {
+    "name": "nng-user-testing-playbook",
+    "family": "Usability",
+    "description": "Run practical moderated/unmoderated user testing plans with clear success criteria."
+  },
+  {
+    "name": "nng-ux-research-orchestrator",
+    "family": "Usability",
+    "description": "Route UX tasks to the right NN/g-style domain workflow and produce evidence-based recommendations."
+  },
+  {
+    "name": "nng-web-usability",
+    "family": "Usability",
+    "description": "General web usability audit using evidence-based heuristics and task-based validation."
+  },
+  {
+    "name": "nng-writing-for-web",
+    "family": "Usability",
+    "description": "Improve web copy for scan-first UX reading behavior."
+  },
+  {
+    "name": "nng-young-users-ux",
+    "family": "Usability",
+    "description": "Evaluate UX for young users with age-appropriate comprehension and safety standards."
   },
   {
     "name": "flow-ai-chat",
@@ -442,7 +1232,7 @@
   {
     "name": "wireframe-handoff",
     "family": "Wireframing",
-    "description": "Use when presenting wireframes to stakeholders, clients, or executives; when wireframes are ready for build and developers need a handoff; when a developer asks \\\"what happens when...\\\"; when annotating behavior, states, data sources, validation, or edge cases; when built screens drift from the wireframes during development; or when deciding what to spec in the wireframe versus leave to the build team. Also fires when preparing design alternatives for a sign-off meeting."
+    "description": "Use when presenting wireframes to stakeholders, clients, or executives; when wireframes are ready for build and developers need a handoff; when a developer asks \"what happens when...\"; when annotating behavior, states, data sources, validation, or edge cases; when built screens drift from the wireframes during development; or when deciding what to spec in the wireframe versus leave to the build team. Also fires when preparing design alternatives for a sign-off meeting."
   },
   {
     "name": "wireframe-ideation",
@@ -453,5 +1243,10 @@
     "name": "wireframe-principles",
     "family": "Wireframing",
     "description": "Use when a wireframe reads flat and everything looks equally important, when boxes or text edges are misaligned and the layout feels thrown together, when reviewers can't tell what's clickable or where to look first, when greeked/lorem text is hiding real content decisions, when color or typography starts sneaking into a wireframe, or when reviewing any wireframe's visual logic — hierarchy, alignment, clarity — before sharing it."
+  },
+  {
+    "name": "wireframe-sketch",
+    "family": "Wireframing",
+    "description": "A hand-drawn wireframe exploration — graph-paper background, marker / pencil tone, multiple tab labels for variants, sticky-note annotations, scribbled chart placeholders, hatched fills. Reads like a designer's whiteboard before any pixels are committed. Use when the brief asks for \"wireframe\", \"sketch wireframe\", \"hand-drawn\", \"lo-fi\", \"whiteboard\", \"草稿\", or \"手绘原型\"."
   }
 ]
