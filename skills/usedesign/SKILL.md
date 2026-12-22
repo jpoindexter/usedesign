@@ -7,7 +7,7 @@ description: "Use when the user invokes $usedesign or /usedesign, or hands over 
 
 One entry point over every installed design skill. Read the task, narrow the available skills down to the best **2–5**, load them, apply them. Don't design from memory — the picked skills carry the concrete specs.
 
-Use the current project’s tokens, components, platforms and verification commands. Treat examples as illustrations. Never import another product’s branding, paths or layout rules by default.
+Skip catalog advertisements that require installing a separate bundle to get any instructions. Use the current project’s tokens, components, platforms and verification commands. Treat examples as illustrations. Never import another product’s branding, paths or layout rules by default.
 
 ## How to route (do this in order)
 
@@ -20,6 +20,10 @@ Use the current project’s tokens, components, platforms and verification comma
 5. **Announce + load.** State `Skills matched (N): …`, load each (see "Loading"), then apply. End with `Skills applied: …`.
 
 ## Routing heuristics (task signal → where to look)
+
+For substantial screen design, redesign, agent workspaces, generic-looking results or a rendered critique, select [`design-director`](https://github.com/jpoindexter/design-director) when enabled, before deferring to a family. Count it and its companions toward the cap. If `use` already selected it, continue that workflow once. For reference-led demos open its `references/demo-review.md`. For small corrections preserve the current direction and compare the affected region. For audits respect read-only scope.
+
+For visual taste, use the director’s `references/taste.md` when available. Choose one enabled Taste guide for the surface, such as `taste-skill:design-taste-frontend` for public sites, and use `anti-slop-design-law` for critique when available. If the director is absent, use the relevant specialists below.
 
 | Task signal | Prioritize |
 |---|---|

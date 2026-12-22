@@ -49,7 +49,7 @@ const CROSS_CUTTING = new Set([
   'awww', 'awwwards-interface-evaluation', 'brand',
   'canvas-design', 'clarifying-strategy', 'conducting-research',
   'creating-touchpoints', 'design-brief', 'design-consultation',
-  'design-critique', 'design-guide', 'design-handoff',
+  'design-critique', 'design-director', 'design-guide', 'design-handoff',
   'design-html', 'design-md', 'design-md-extractor',
   'design-review', 'design-shotgun', 'design-system',
   'design-system-audit', 'design-system-extraction', 'design-system-frameworks',
@@ -105,7 +105,9 @@ for (const skillsDir of roots) {
   for (const folder of readdirSync(skillsDir)) {
     const file = join(skillsDir, folder, 'SKILL.md');
     if (!existsSync(file) || !statSync(file).isFile()) continue;
-    const header = readFileSync(file, 'utf8').replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---[ \t]*(?:\n|$)/)?.[1];
+    const source = readFileSync(file, 'utf8');
+    if (/catalogue entry advertises the skill in Open Design/i.test(source)) continue;
+    const header = source.replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---[ \t]*(?:\n|$)/)?.[1];
     if (!header) continue;
     const name = field(header, 'name');
     const family = familyOf(name);
